@@ -1,18 +1,20 @@
 # 🚀 AI Dev Tasks 🤖
 
-Welcome to **AI Dev Tasks**! This repository provides a collection of markdown files designed to supercharge your feature development workflow with AI-powered IDEs and CLIs. Originally built for [Cursor](https://cursor.sh/), these tools work with any AI coding assistant including Claude Code, Windsurf, and others. By leveraging these structured prompts, you can systematically approach building features, from ideation to implementation, with built-in checkpoints for verification.
+Welcome to **AI Dev Tasks**! This repository provides streamlined markdown prompts designed to supercharge your feature development workflow with AI-powered IDEs and CLIs. Originally built for [Cursor](https://cursor.sh/), these tools work with any AI coding assistant including Claude Code, Windsurf, and others.
 
-Stop wrestling with monolithic AI requests and start guiding your AI collaborator step-by-step!
+Optimized for modern AI models like Claude Sonnet 4.5, these prompts provide just enough structure to keep development systematic without over-constraining the AI's capabilities.
 
 ## ✨ The Core Idea
 
-Building complex features with AI can sometimes feel like a black box. This workflow aims to bring structure, clarity, and control to the process by:
+Building complex features with AI requires structure and control. This workflow provides a systematic approach:
 
-1. **Defining Scope:** Clearly outlining what needs to be built with a Product Requirement Document (PRD).
-2. **Detailed Planning:** Breaking down the PRD into a granular, actionable task list.
-3. **Iterative Implementation:** Guiding the AI to tackle one task at a time, allowing you to review and approve each change.
+1. **Define Scope:** Create a clear Product Requirement Document (PRD)
+2. **Plan Implementation:** Break down the PRD into actionable tasks
+3. **Iterate with Oversight:** Work through tasks one at a time with review checkpoints
 
-This structured approach helps ensure the AI stays on track, makes it easier to debug issues, and gives you confidence in the generated code.
+This structured approach keeps AI on track, simplifies debugging, and gives you confidence in the generated code.
+
+**Optimized for Modern AI:** These prompts are designed for Claude Sonnet 4.5 and other advanced models - concise, focused, and trusting the AI's improved reasoning capabilities.
 
 ## Workflow: From Idea to Implemented Feature 💡➡️💻
 
@@ -20,33 +22,29 @@ Here's the step-by-step process using the `.md` files in this repository:
 
 ### 1️⃣ Create a Product Requirement Document (PRD)
 
-First, lay out the blueprint for your feature. A PRD clarifies what you're building, for whom, and why.
+Define what you're building and why with a clear PRD.
 
-You can create a lightweight PRD directly within your AI tool of choice:
-
-1. Ensure you have the `create-prd.md` file from this repository accessible.
+1. Ensure you have the `create-prd.md` file accessible
 2. In your AI tool, initiate PRD creation:
 
     ```text
     Use @create-prd.md
-    Here's the feature I want to build: [Describe your feature in detail]
-    Reference these files to help you: [Optional: @file1.py @file2.ts]
+    Here's the feature I want to build: [Describe your feature]
+    Reference these files: [Optional: @file1.py @file2.ts]
     ```
-    *(Pro Tip: For Cursor users, MAX mode is recommended for complex PRDs if your budget allows for more comprehensive generation.)*
 
     ![Example of initiating PRD creation](https://pbs.twimg.com/media/Go6DDlyX0AAS7JE?format=jpg&name=large)
 
 ### 2️⃣ Generate Your Task List from the PRD
 
-With your PRD drafted (e.g., `MyFeature-PRD.md`), the next step is to generate a detailed, step-by-step implementation plan for your AI Developer.
+Transform your PRD into a detailed implementation plan.
 
-1. Ensure you have `generate-tasks.md` accessible.
-2. In your AI tool, use the PRD to create tasks:
+1. Ensure you have `generate-tasks.md` accessible
+2. In your AI tool, generate the task list:
 
     ```text
-    Now take @MyFeature-PRD.md and create tasks using @generate-tasks.md
+    Create tasks from @MyFeature-PRD.md using @generate-tasks.md
     ```
-    *(Note: Replace `@MyFeature-PRD.md` with the actual filename of the PRD you generated in step 1.)*
 
     ![Example of generating tasks from PRD](https://pbs.twimg.com/media/Go6FITbWkAA-RCT?format=jpg&name=medium)
 
@@ -120,12 +118,11 @@ If you'd like to see this in action, I demonstrated it on [Claire Vo's "How I AI
 
 ### Cursor
 
-Cursor users can follow the workflow described above, using the `.md` files directly in the Agent chat:
+Cursor users can follow the workflow using the `.md` files directly in the Agent chat:
 
 1. Ensure you have the files from this repository accessible
-2. In Cursor's Agent chat, reference files with `@` (e.g., `@create-prd.md`)
+2. Reference files with `@` (e.g., `@create-prd.md`)
 3. Follow the 5-step workflow as outlined above
-4. **MAX Mode for PRDs:** Using MAX mode in Cursor for PRD creation can yield more thorough results if your budget supports it
 
 ### Claude Code
 
@@ -175,11 +172,11 @@ For other AI-powered IDEs or CLIs:
 
 ## 💡 Tips for Success
 
-* **Be Specific:** The more context and clear instructions you provide (both in your initial feature description and any clarifications), the better the AI's output will be.
-* **Use a Capable Model:** The free version of Cursor currently uses less capable AI models that often struggle to follow the structured instructions in this workflow. For best results, consider upgrading to the Pro plan to ensure consistent, accurate task execution.
-* **MAX Mode for PRDs:** As mentioned, using MAX mode in Cursor for PRD creation (`create-prd.mdc`) can yield more thorough and higher-quality results if your budget supports it.
-* **Correct File Tagging:** Always ensure you're accurately tagging the PRD filename (e.g., `@MyFeature-PRD.md`) when generating tasks.
-* **Patience and Iteration:** AI is a powerful tool, but it's not magic. Be prepared to guide, correct, and iterate. This workflow is designed to make that iteration process smoother.
+* **Be Specific:** Provide clear context in your feature descriptions and clarifications
+* **Use Modern Models:** This workflow is optimized for advanced models like Claude Sonnet 4.5. Older or less capable models may struggle with the structured approach
+* **Reference Relevant Files:** Tag existing files to give the AI context about your codebase patterns
+* **Review Each Step:** The checkpoint-based workflow ensures quality - don't skip the review steps
+* **Iterate as Needed:** Guide and correct the AI when necessary; this workflow makes iteration straightforward
 
 ## 🤝 Contributing
 
